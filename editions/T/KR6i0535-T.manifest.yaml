@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0535/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0535/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘離文字普光明藏經
+  identifiers:
+    krp: KR6i0535
+    cbeta: T17n0829
+    cbeta_old_id: T17n0829
+    authorityid: CA0002025
+    json_key: T0829
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0829.xml
+    old_id: T17n0829
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0535_000-T.yaml, hash: 'sha256:1062e56c4c0ffd4ab332d0530459d5ac684b495823fbfae08ab80ddbcddfbd65'}
+  - {seq: 1, filename: KR6i0535_001-T.yaml, hash: 'sha256:d0737c177ebc4451dc165772cc06701f13769756e8df65aaac46d7775ba9d0db'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0535_000-T.markers.yaml, hash: 'sha256:bf4e36a92449fb16f7c8df0dd32608df3d8cd93751ea0f35db4be458a73f561c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0535_001-T.markers.yaml, hash: 'sha256:cc2b96fafa4847dad8ad149010b793a4a771bb0415a411542cfd0fec9832b1a2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0535_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1967
+  label: 大乘離文字普光明藏經
+  type: juan
+  level: 1
+hash: sha256:f789ec6929935c59b319092cb2ca76513f163aa63303b211ac80a43f3199989a

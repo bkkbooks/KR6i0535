@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0535/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘離文字普光明藏經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0829.xml
+    old_id: T17n0829
+hash: sha256:1062e56c4c0ffd4ab332d0530459d5ac684b495823fbfae08ab80ddbcddfbd65
