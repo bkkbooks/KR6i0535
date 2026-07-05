@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0535_000.yaml, hash: 'sha256:1062e56c4c0ffd4ab332d0530459d5ac684b495823fbfae08ab80ddbcddfbd65'}
-  - {seq: 1, filename: KR6i0535_001.yaml, hash: 'sha256:370d1f1ffa25d8f7a270eea3ac984183d9c0fe10c4d4efa3b87cc7238361f73c'}
+  - {seq: 1, filename: KR6i0535_001.yaml, hash: 'sha256:d0737c177ebc4451dc165772cc06701f13769756e8df65aaac46d7775ba9d0db'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0535_001.markers.yaml, hash: 'sha256:451233a5b02f31eef67bcb4c51e757be02a0d990df74ff981a45aebc5458278d'}
+  - {seq: 0, role: markers, filename: assets/KR6i0535_000.markers.yaml, hash: 'sha256:ed21bc8a8022ed2677da3e6c04fa8ab374bc6eef67707d19cc9c89b409a35214'}
+  - {seq: 1, role: markers, filename: assets/KR6i0535_001.markers.yaml, hash: 'sha256:8582fe1d2ac18f28418b1bdba3795a127e4adbaf08bdfbaf5eab50390d8837ab'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 大乘離文字普光明藏經
   type: juan
   level: 1
-hash: sha256:f5dc0839defa27348ca62e798b58b2f38019aa887e137065063405d682f822f3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6175ee68f94aeec6e99a5ea5c8f21d1a0209a5dc01375aaba376c559ad4021b8
