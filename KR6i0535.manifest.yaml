@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0535/v1
 canonical_location: https://kanripo.org/bkk/KR6i0535/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘離文字普光明藏經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0535_000.yaml, hash: 'sha256:1062e56c4c0ffd4ab332d0530459d5ac684b495823fbfae08ab80ddbcddfbd65'}
-  - {seq: 1, filename: KR6i0535_001.yaml, hash: 'sha256:d0737c177ebc4451dc165772cc06701f13769756e8df65aaac46d7775ba9d0db'}
+  - {seq: 1, filename: KR6i0535_001.yaml, hash: 'sha256:2367d089fd3214c72ab528af0caba0ed97722d61c6240bee1b95fd742799835d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0535_000.markers.yaml, hash: 'sha256:ed21bc8a8022ed2677da3e6c04fa8ab374bc6eef67707d19cc9c89b409a35214'}
-  - {seq: 1, role: markers, filename: assets/KR6i0535_001.markers.yaml, hash: 'sha256:8582fe1d2ac18f28418b1bdba3795a127e4adbaf08bdfbaf5eab50390d8837ab'}
+  - {seq: 1, role: markers, filename: assets/KR6i0535_001.markers.yaml, hash: 'sha256:3e13c607fff92f925e135b3e2c683a0e7188bd6119787424c6402cafff122c0f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 大乘離文字普光明藏經
   type: juan
   level: 1
-hash: sha256:6175ee68f94aeec6e99a5ea5c8f21d1a0209a5dc01375aaba376c559ad4021b8
+hash: sha256:b2a7e4242408b932b815942666cc58e2e5a49760aa907c6c82dd342555b0e328
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
